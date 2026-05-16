@@ -1,5 +1,7 @@
 # feishu-streaming-card
 
+> 中文版：[README.zh-CN.md](./README.zh-CN.md)
+
 Minimal helper for **Feishu / Lark CardKit** streaming cards — give your AI bot a native typewriter effect with a coloured final card swap-in, in ~10 lines.
 
 ```python

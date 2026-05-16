@@ -1,5 +1,7 @@
 # hermes-feishu-streaming-card (Claude Code skill)
 
+> 中文版：[README.zh-CN.md](./README.zh-CN.md)
+
 A Claude Code skill that patches a Hermes Agent installation so its
 Feishu gateway uses [`feishu-streaming-card`](https://pypi.org/project/feishu-streaming-card/)
 for streaming output.
