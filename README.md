@@ -209,6 +209,16 @@ The streaming phase only allows **a single markdown element** — that's a Feish
 
 ---
 
+## Hermes Agent integration
+
+If you want this typewriter effect inside an existing **Hermes Agent**
+deployment (not a fresh bot), there are two ready-made paths:
+
+| Path | Audience | What you do |
+|---|---|---|
+| Claude Code skill | Claude Code users | `/hermes-feishu-streaming-card` — see [`skills/hermes-feishu-streaming-card/`](./skills/hermes-feishu-streaming-card/) |
+| Implementation spec | Any AI coding tool / human | Hand [`SPEC.md`](./SPEC.md) to your AI assistant; it has every code block, anchor location, and acceptance test the implementation needs |
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).

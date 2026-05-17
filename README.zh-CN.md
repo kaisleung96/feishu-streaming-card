@@ -220,6 +220,16 @@ async with await StreamingCard.open(
 
 ---
 
+## Hermes Agent 集成
+
+如果你想在**已部署的 Hermes Agent** 上加这个打字机效果（而不是从头
+写一个新机器人），有两条现成的路径：
+
+| 路径 | 适合谁 | 怎么用 |
+|---|---|---|
+| Claude Code skill | Claude Code 用户 | `/hermes-feishu-streaming-card` —— 见 [`skills/hermes-feishu-streaming-card/`](./skills/hermes-feishu-streaming-card/) |
+| 实现规格文档 | 任何 AI 编码工具 / 人 | 把 [`SPEC.zh-CN.md`](./SPEC.zh-CN.md) 喂给你的 AI 助手；里面有每段代码、每个锚点位置和验收测试 |
+
 ## License
 
 MIT —— 见 [LICENSE](./LICENSE)。
